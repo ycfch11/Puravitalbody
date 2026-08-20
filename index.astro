@@ -1,0 +1,177 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const schema = `<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://purevitalbody.com/#org","name":"Pure Vital Body","url":"https://purevitalbody.com","logo":"https://purevitalbody.com/favicon.svg","description":"A practical health education resource on weight loss, nutrition and healthy habits."},
+{"@type":"WebSite","url":"https://purevitalbody.com","name":"Pure Vital Body","publisher":{"@id":"https://purevitalbody.com/#org"}}
+]}
+</script>`;
+---
+<Layout
+  title="Pure Vital Body — Practical Weight Loss & Healthy Living"
+  description="Evidence-informed guides on weight loss, nutrition, and healthy habits — plus honest supplement reviews only when they're genuinely relevant."
+  path="/"
+  active="home"
+  schema={schema}
+>
+<section class="pv-hero">
+  <div class="pv-hero-inner">
+    <span class="pv-eyebrow">Practical, Evidence-Informed Guidance</span>
+    <h1 class="pv-h1">Practical Guidance for Weight Loss &amp; Healthy Living</h1>
+    <p class="pv-lede">Pure Vital Body helps you understand what actually affects weight loss, nutrition and daily habits — in plain language, with sources you can check. We recommend specific products only when they genuinely fit what you're trying to solve.</p>
+    <div class="pv-cta-row">
+      <a href="/weight-loss/complete-guide/" class="pv-btn-primary">Explore Healthy Living Guides</a>
+      <a href="/supplements/" class="pv-btn-secondary">Explore Supplement Reviews</a>
+    </div>
+  </div>
+</section>
+
+<section class="pv-section">
+  <div class="pv-section-head">
+    <span class="pv-section-tag">Weight Loss</span>
+    <h2 class="pv-section-title">Featured Weight Loss Guides</h2>
+    <p class="pv-section-desc">Start with the fundamentals — why weight loss stalls, how a calorie deficit actually works, and where most plans go wrong.</p>
+  </div>
+  <div class="pv-grid3">
+    <a href="/weight-loss/why-am-i-not-losing-weight/" class="pv-card">
+      <span class="pv-card-tag">Troubleshooting</span>
+      <h3 class="pv-card-title">Why Am I Not Losing Weight Despite Eating Less?</h3>
+      <p class="pv-card-desc">Seven overlooked reasons a calorie deficit stops producing results — and how to check each one.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+    <a href="/weight-loss/calorie-deficit-explained/" class="pv-card">
+      <span class="pv-card-tag">Fundamentals</span>
+      <h3 class="pv-card-title">How to Build a Sustainable Calorie Deficit</h3>
+      <p class="pv-card-desc">The actual math behind fat loss, and why extreme deficits usually backfire.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+    <a href="/weight-loss/common-mistakes/" class="pv-card">
+      <span class="pv-card-tag">Guide</span>
+      <h3 class="pv-card-title">7 Common Weight Loss Mistakes</h3>
+      <p class="pv-card-desc">The patterns that quietly stall progress for otherwise consistent people.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+  </div>
+</section>
+
+<section class="pv-section pv-supp-band">
+  <div class="pv-section-head">
+    <span class="pv-section-tag">Nutrition</span>
+    <h2 class="pv-section-title">Nutrition &amp; Meal Ideas</h2>
+    <p class="pv-section-desc">Practical food guidance — no restrictive rules, no "clean eating" absolutism.</p>
+  </div>
+  <div class="pv-grid3">
+    <a href="/nutrition/protein-and-weight-loss/" class="pv-card">
+      <span class="pv-card-tag">Nutrition Basics</span>
+      <h3 class="pv-card-title">How Much Protein Do You Need for Weight Loss?</h3>
+      <p class="pv-card-desc">A simple, individualized way to estimate your target — no extreme numbers required.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+    <a href="/nutrition/high-protein-breakfasts/" class="pv-card">
+      <span class="pv-card-tag">Practical</span>
+      <h3 class="pv-card-title">High-Protein Breakfast Ideas</h3>
+      <p class="pv-card-desc">Ten realistic options for people who don't have 40 minutes to cook in the morning.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+    <a href="/nutrition/" class="pv-card">
+      <span class="pv-card-tag">Category</span>
+      <h3 class="pv-card-title">Browse All Nutrition Guides</h3>
+      <p class="pv-card-desc">Meal planning, label reading, and food guidance that fits a normal schedule.</p>
+      <span class="pv-card-link">See all →</span>
+    </a>
+  </div>
+</section>
+
+<section class="pv-section">
+  <div class="pv-section-head">
+    <span class="pv-section-tag">Healthy Habits</span>
+    <h2 class="pv-section-title">Healthy Habit Guides</h2>
+    <p class="pv-section-desc">Weight and energy are shaped by more than food — sleep, stress and consistency matter just as much.</p>
+  </div>
+  <div class="pv-grid3">
+    <a href="/healthy-habits/sustainable-habits-guide/" class="pv-card">
+      <span class="pv-card-tag">Pillar Guide</span>
+      <h3 class="pv-card-title">Building Habits That Actually Last</h3>
+      <p class="pv-card-desc">Why willpower-based plans fail, and what tends to work instead.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+    <a href="/healthy-habits/consistency-over-perfection/" class="pv-card">
+      <span class="pv-card-tag">Mindset</span>
+      <h3 class="pv-card-title">Consistency Over Perfection</h3>
+      <p class="pv-card-desc">Why "all or nothing" thinking derails more progress than any single bad meal.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+    <a href="/healthy-habits/" class="pv-card">
+      <span class="pv-card-tag">Category</span>
+      <h3 class="pv-card-title">Browse All Habit Guides</h3>
+      <p class="pv-card-desc">Sleep, hydration, stress and the small routines that add up.</p>
+      <span class="pv-card-link">See all →</span>
+    </a>
+  </div>
+</section>
+
+<section class="pv-section pv-supp-band">
+  <div class="pv-section-head">
+    <span class="pv-section-tag">Supplements</span>
+    <h2 class="pv-section-title">Understand Before You Buy</h2>
+    <p class="pv-section-desc">Supplements are tools, not solutions. Before spending money on anything, it helps to understand what the ingredients actually do — and don't do.</p>
+  </div>
+  <div class="pv-grid3">
+    <a href="/supplements/what-actually-matters/" class="pv-card">
+      <span class="pv-card-tag">Pillar Guide</span>
+      <h3 class="pv-card-title">What Actually Matters in a Weight-Loss Supplement</h3>
+      <p class="pv-card-desc">A realistic framework for evaluating any product before you buy it.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+    <a href="/supplements/how-to-read-a-label/" class="pv-card">
+      <span class="pv-card-tag">Practical</span>
+      <h3 class="pv-card-title">How to Read a Supplement Label</h3>
+      <p class="pv-card-desc">What proprietary blends, dosages and certifications actually tell you.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+    <a href="/supplements/questions-before-buying/" class="pv-card">
+      <span class="pv-card-tag">Checklist</span>
+      <h3 class="pv-card-title">Questions to Ask Before Buying</h3>
+      <p class="pv-card-desc">A short checklist to run through before any weight-loss supplement purchase.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+  </div>
+</section>
+
+<section class="pv-section">
+  <div class="pv-section-head">
+    <span class="pv-section-tag">Reviews</span>
+    <h2 class="pv-section-title">Carefully Selected Product Reviews</h2>
+    <p class="pv-section-desc">We only publish a review after researching the ingredients and evidence in depth. See our <a href="/editorial-policy/" class="inline-link" style="color:#155e35;text-decoration:underline">editorial policy</a> for how we select and evaluate products.</p>
+  </div>
+  <a href="/reviews/citrus-burn/" class="pv-review-card">
+    <div>
+      <span class="pv-review-badge">Affiliate Review</span>
+      <h3 class="pv-card-title" style="margin-top:0">Citrus Burn: Ingredients, Evidence &amp; Honest Verdict</h3>
+      <p class="pv-card-desc">A researched look at what's in it, what the evidence supports, who it may and may not suit, and how it compares to alternatives.</p>
+      <span class="pv-card-link">Read the full analysis →</span>
+    </div>
+  </a>
+  <a href="/reviews/bellyflush/" class="pv-review-card" style="margin-top:1rem">
+    <div>
+      <span class="pv-review-badge">Affiliate Review</span>
+      <h3 class="pv-card-title" style="margin-top:0">BellyFlush: Digestive Support, Reviewed Honestly</h3>
+      <p class="pv-card-desc">Not a fat-loss product — we explain exactly what it is and who it may suit.</p>
+      <span class="pv-card-link">Read the full analysis →</span>
+    </div>
+  </a>
+</section>
+
+<section class="pv-trust-band">
+  <div class="pv-trust-inner">
+    <span class="pv-section-tag">About Pure Vital Body</span>
+    <h2 class="pv-section-title" style="margin-top:.5rem">Written to Help First</h2>
+    <p style="color:#4b5563;line-height:1.75;margin-top:1rem;font-size:.95rem">Pure Vital Body exists to give people clear, honest information about weight loss, nutrition and healthy habits — without exaggerated claims or pressure to buy anything. Some pages include affiliate links, always disclosed, and we only recommend products that fit the evidence and the reader's actual situation.</p>
+    <div class="pv-cta-row" style="margin-top:1.5rem">
+      <a href="/about/" class="pv-btn-secondary">About Us</a>
+      <a href="/editorial-policy/" class="pv-btn-secondary">Editorial Policy</a>
+    </div>
+  </div>
+</section>
+</Layout>

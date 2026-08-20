@@ -1,0 +1,47 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const schema = `<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":"Product Reviews","url":"https://purevitalbody.com/reviews/","description":"We publish a review only after researching the ingredients and evidence thoroughly. These pages contain affiliate links, always clearly disclosed — see our"}
+</script>`;
+---
+<Layout
+  title="Product Reviews | Pure Vital Body"
+  description="We publish a review only after researching the ingredients and evidence thoroughly. These pages contain affiliate links, always clearly disclosed — see our"
+  path="/reviews/"
+  active="reviews"
+  schema={schema}
+>
+<nav class="pv-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span style="color:#1c1c1e">Product Reviews</span></nav>
+<section class="pv-hero" style="padding-top:2rem">
+  <div class="pv-hero-inner">
+    <span class="pv-eyebrow">Reviews</span>
+    <h1 class="pv-h1">Product Reviews</h1>
+    <p class="pv-lede">We publish a review only after researching the ingredients and evidence thoroughly. These pages contain affiliate links, always clearly disclosed — see our editorial policy for how products are selected.</p>
+  </div>
+</section>
+<section class="pv-section">
+  <div class="pv-grid3">
+<a href="/reviews/citrus-burn/" class="pv-card">
+      <span class="pv-card-tag">Affiliate Review</span>
+      <h3 class="pv-card-title">Citrus Burn: Ingredients, Evidence & Honest Verdict</h3>
+      <p class="pv-card-desc">What's in it, what the evidence supports, who it may and may not suit.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+<a href="/supplements/questions-before-buying/" class="pv-card">
+      <span class="pv-card-tag">Read First</span>
+      <h3 class="pv-card-title">Questions to Ask Before Buying</h3>
+      <p class="pv-card-desc">Useful context to have before reading any review, including ours.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+  </div>
+<a href="/reviews/bellyflush/" class="pv-review-card" style="margin-top:1rem">
+    <div>
+      <span class="pv-review-badge">Affiliate Review</span>
+      <h3 class="pv-card-title" style="margin-top:0">BellyFlush: Ingredients, Evidence &amp; Honest Verdict</h3>
+      <p class="pv-card-desc">A digestive supplement, not a fat-loss product — we explain exactly what it is, what it isn't, and who should avoid it.</p>
+      <span class="pv-card-link">Read the full analysis →</span>
+    </div>
+  </a>
+</section>
+</Layout>

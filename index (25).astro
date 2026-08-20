@@ -1,0 +1,51 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const schema = `<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":"Understand Before You Buy","url":"https://purevitalbody.com/supplements/","description":"Supplements are tools, not solutions — and most of what's marketed doesn't hold up to scrutiny. This section explains what to look for before spending mone"}
+</script>`;
+---
+<Layout
+  title="Understand Before You Buy | Pure Vital Body"
+  description="Supplements are tools, not solutions — and most of what's marketed doesn't hold up to scrutiny. This section explains what to look for before spending mone"
+  path="/supplements/"
+  active="supplements"
+  schema={schema}
+>
+<nav class="pv-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span style="color:#1c1c1e">Understand Before You Buy</span></nav>
+<section class="pv-hero" style="padding-top:2rem">
+  <div class="pv-hero-inner">
+    <span class="pv-eyebrow">Supplements</span>
+    <h1 class="pv-h1">Understand Before You Buy</h1>
+    <p class="pv-lede">Supplements are tools, not solutions — and most of what's marketed doesn't hold up to scrutiny. This section explains what to look for before spending money on anything.</p>
+  </div>
+</section>
+<section class="pv-section">
+  <div class="pv-grid3">
+<a href="/supplements/what-actually-matters/" class="pv-card">
+      <span class="pv-card-tag">Start Here — Pillar Guide</span>
+      <h3 class="pv-card-title">What Actually Matters in a Weight-Loss Supplement</h3>
+      <p class="pv-card-desc">A realistic framework for evaluating any product before you buy it.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+<a href="/supplements/how-to-read-a-label/" class="pv-card">
+      <span class="pv-card-tag">Practical</span>
+      <h3 class="pv-card-title">How to Read a Supplement Label</h3>
+      <p class="pv-card-desc">What proprietary blends, dosages and certifications actually tell you.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+<a href="/supplements/questions-before-buying/" class="pv-card">
+      <span class="pv-card-tag">Checklist</span>
+      <h3 class="pv-card-title">Questions to Ask Before Buying</h3>
+      <p class="pv-card-desc">A short checklist to run through before any purchase.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+<a href="/reviews/citrus-burn/" class="pv-card">
+      <span class="pv-card-tag">Review</span>
+      <h3 class="pv-card-title">Citrus Burn: Ingredients, Evidence & Verdict</h3>
+      <p class="pv-card-desc">One example of this framework applied to a specific product.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+  </div>
+</section>
+</Layout>

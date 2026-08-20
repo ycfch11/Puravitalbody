@@ -1,0 +1,57 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const schema = `<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":"Nutrition That Fits a Normal Life","url":"https://purevitalbody.com/nutrition/","description":"No elimination diets, no 'clean eating' absolutism — just practical guidance on protein, meals and planning that a busy person can actually follow."}
+</script>`;
+---
+<Layout
+  title="Nutrition That Fits a Normal Life | Pure Vital Body"
+  description="No elimination diets, no 'clean eating' absolutism — just practical guidance on protein, meals and planning that a busy person can actually follow."
+  path="/nutrition/"
+  active="nutrition"
+  schema={schema}
+>
+<nav class="pv-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span style="color:#1c1c1e">Nutrition That Fits a Normal Life</span></nav>
+<section class="pv-hero" style="padding-top:2rem">
+  <div class="pv-hero-inner">
+    <span class="pv-eyebrow">Nutrition</span>
+    <h1 class="pv-h1">Nutrition That Fits a Normal Life</h1>
+    <p class="pv-lede">No elimination diets, no 'clean eating' absolutism — just practical guidance on protein, meals and planning that a busy person can actually follow.</p>
+  </div>
+</section>
+<section class="pv-section">
+  <div class="pv-grid3">
+<a href="/nutrition/protein-and-weight-loss/" class="pv-card">
+      <span class="pv-card-tag">Nutrition Basics</span>
+      <h3 class="pv-card-title">How Much Protein Do You Need for Weight Loss?</h3>
+      <p class="pv-card-desc">A simple, individualized way to estimate your target.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+<a href="/nutrition/high-protein-breakfasts/" class="pv-card">
+      <span class="pv-card-tag">Practical</span>
+      <h3 class="pv-card-title">High-Protein Breakfast Ideas</h3>
+      <p class="pv-card-desc">Ten realistic options for busy mornings.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+<a href="/weight-loss/calorie-deficit-explained/" class="pv-card">
+      <span class="pv-card-tag">Related</span>
+      <h3 class="pv-card-title">How to Build a Sustainable Calorie Deficit</h3>
+      <p class="pv-card-desc">Understand the calorie side before optimizing food choices.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+<a href="/supplements/how-to-read-a-label/" class="pv-card">
+      <span class="pv-card-tag">Related</span>
+      <h3 class="pv-card-title">How to Read a Supplement Label</h3>
+      <p class="pv-card-desc">The same label-literacy skills apply to packaged food, too.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+  <a href="/nutrition/bloating-and-digestion/" class="pv-card">
+      <span class="pv-card-tag">Digestive Health</span>
+      <h3 class="pv-card-title">Bloating &amp; Digestion: What Actually Helps</h3>
+      <p class="pv-card-desc">Practical fixes for occasional bloating, and when a digestive supplement might make sense.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+  </div>
+</section>
+</Layout>

@@ -1,0 +1,39 @@
+---
+export interface Props {
+  active?: string;
+}
+const { active = '' } = Astro.props;
+
+const links = [
+  { href: '/weight-loss/', label: 'Weight Loss', key: 'weight-loss' },
+  { href: '/nutrition/', label: 'Nutrition', key: 'nutrition' },
+  { href: '/healthy-habits/', label: 'Healthy Habits', key: 'habits' },
+  { href: '/supplements/', label: 'Supplements', key: 'supplements' },
+  { href: '/reviews/', label: 'Reviews', key: 'reviews' },
+  { href: '/about/', label: 'About', key: 'about' },
+];
+---
+<header class="pv-nav">
+  <div class="pv-nav-inner">
+    <a href="/" class="pv-logo">
+      <span class="pv-logo-mark">🌱</span>
+      <span class="pv-logo-text">Pure Vital Body</span>
+    </a>
+    <ul class="pv-menu">
+      {links.map((l) => (
+        <li><a href={l.href} style={active === l.key ? 'color:#155e35;font-weight:700' : ''}>{l.label}</a></li>
+      ))}
+    </ul>
+    <button class="pv-menu-toggle" id="pvMenuToggle" aria-label="Menu">☰</button>
+  </div>
+  <nav id="pvMobileMenu" class="pv-mobile-menu">
+    {links.map((l) => <a href={l.href}>{l.label}</a>)}
+    <a href="/contact/">Contact</a>
+  </nav>
+</header>
+
+<script>
+  document.getElementById('pvMenuToggle')?.addEventListener('click', () => {
+    document.getElementById('pvMobileMenu')?.classList.toggle('open');
+  });
+</script>

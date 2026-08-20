@@ -1,0 +1,51 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const schema = `<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":"The Habits Behind Lasting Results","url":"https://purevitalbody.com/healthy-habits/","description":"Diet and exercise get most of the attention, but sleep, stress and consistency often decide whether progress actually sticks."}
+</script>`;
+---
+<Layout
+  title="The Habits Behind Lasting Results | Pure Vital Body"
+  description="Diet and exercise get most of the attention, but sleep, stress and consistency often decide whether progress actually sticks."
+  path="/healthy-habits/"
+  active="habits"
+  schema={schema}
+>
+<nav class="pv-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span style="color:#1c1c1e">The Habits Behind Lasting Results</span></nav>
+<section class="pv-hero" style="padding-top:2rem">
+  <div class="pv-hero-inner">
+    <span class="pv-eyebrow">Healthy Habits</span>
+    <h1 class="pv-h1">The Habits Behind Lasting Results</h1>
+    <p class="pv-lede">Diet and exercise get most of the attention, but sleep, stress and consistency often decide whether progress actually sticks.</p>
+  </div>
+</section>
+<section class="pv-section">
+  <div class="pv-grid3">
+<a href="/healthy-habits/sustainable-habits-guide/" class="pv-card">
+      <span class="pv-card-tag">Start Here — Pillar Guide</span>
+      <h3 class="pv-card-title">Building Habits That Actually Last</h3>
+      <p class="pv-card-desc">Why willpower-based plans fail, and what tends to work instead.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+<a href="/healthy-habits/consistency-over-perfection/" class="pv-card">
+      <span class="pv-card-tag">Mindset</span>
+      <h3 class="pv-card-title">Consistency Over Perfection</h3>
+      <p class="pv-card-desc">Why 'all or nothing' thinking derails more progress than any single bad meal.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+<a href="/weight-loss/why-am-i-not-losing-weight/" class="pv-card">
+      <span class="pv-card-tag">Related</span>
+      <h3 class="pv-card-title">Why Am I Not Losing Weight?</h3>
+      <p class="pv-card-desc">Sleep and stress are two of the seven reasons covered here.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+<a href="/nutrition/high-protein-breakfasts/" class="pv-card">
+      <span class="pv-card-tag">Related</span>
+      <h3 class="pv-card-title">High-Protein Breakfast Ideas</h3>
+      <p class="pv-card-desc">A concrete habit to start with this week.</p>
+      <span class="pv-card-link">Read the guide →</span>
+    </a>
+  </div>
+</section>
+</Layout>
